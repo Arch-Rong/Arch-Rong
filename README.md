@@ -20,8 +20,8 @@ Building intelligent products with modern web + LLMs.
 
 ## 🚀 Projects
 
-### 🔹 my-rag AI knowledge base & RAG retrieval system
-### 🔹 [AI Video Generation Platform](https://video-generation.rongwr.xyz/)
+-  🔹 my-rag AI knowledge base & RAG retrieval system
+-  🔹 [AI Video Generation Platform](https://video-generation.rongwr.xyz/)
 
 
 
