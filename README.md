@@ -1,29 +1,41 @@
 # Hi, I'm Arch 👋
 
-A frontend developer transitioning into AI & Fullstack Engineering.
+**Frontend Engineer → AI Fullstack Engineer**
 
-Currently focused on:
+I enjoy building products where **modern web meets AI**.
 
-- React / Next.js
-- NestJS / FastAPI
-- Python
-- React Native
-- Vue / Nuxt
-- AI Applications
-- RAG Systems
-- AI Agents
-- Modern Web Architecture
+Currently exploring:
 
-Building intelligent products with modern web + LLMs.
+* ⚛️ React / Next.js / Vue / Nuxt
+* 🐍 Python / FastAPI / NestJS
+* 🤖 LLM Applications
+* 🧠 RAG & AI Agents
+* 📚 LangChain.js / LangGraph
+* 🎨 Canvas · Tiptap · React Flow · Fabric.js
+* 📱 React Native / Electron / Tauri
+
+I love turning ideas into intelligent products—
+
+from **AI editors**, **knowledge bases**, and **workflow automation** to **creative generation tools**.
+
+Always learning.
+Always building.
+Always shipping.
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
--  🔹 my-rag AI knowledge base & RAG retrieval system
--  🔹 [AI Video Generation Platform](https://video-generation.rongwr.xyz/)
+### 🔹 my-rag
 
+An AI Knowledge Base powered by RAG.
 
+> Retrieval • Embedding • Vector Search • Agent Workflow
 
+---
 
+### 🔹 AI Video Generation Platform
 
+Generate AI videos with modern Web + LLM technologies.
+
+https://video-generation.rongwr.xyz/
